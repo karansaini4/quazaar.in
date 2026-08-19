@@ -1,0 +1,39 @@
+.quiz-container {
+    margin: 0 auto;
+    width: 50%;
+    text-align: center;
+    color: black;
+  }
+  
+  .quiz-title {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: black;
+  }
+  
+  .question-text {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: black;
+  }
+  
+  .options-container {
+    margin-bottom: 20px;
+    color: black;
+  }
+  
+  .option-label {
+    display: block;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: black;
+  }
+    
+  body{
+    color: black;
+  }
+  
+  .waiting-message{
+    font-size: 34px;
+    color: rgb(0, 0, 0);
+  }

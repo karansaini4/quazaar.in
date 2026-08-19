@@ -1,0 +1,291 @@
+header, footer {
+    width: 100%;
+    position: fixed; 
+    left: 0;
+    z-index: 1000; 
+    color: rgb(255, 255, 255);
+  }
+  .main-header{
+    background-color: transparent;
+  }
+  header {
+    top: 0;
+  }
+  
+  footer {
+    bottom: 0;
+    display: flex;
+    height: 3%;
+    padding-top: 5px;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+  }
+  header li {
+    color: #ffffff;
+    z-index: 999999999999;
+    font-weight: 800;
+  }
+
+  
+.wave{
+  display: flex;
+  flex-wrap: wrap;
+  height:0.4rem;
+ transition: width 0.3s ease-in-out;
+ align-items: center;
+ justify-content:flex-start;
+ position: relative;
+left:-1.45%
+
+} 
+@media (max-width: 768px) {
+  .wave {
+    display: none;
+  }
+}
+  
+  
+.a1, .a2, .a3, .a4, .a5, .a6, .a7,.a8, .a9, .a10{
+  height:15px;
+  width:15px;
+  border-radius: 50%;
+  color: white;
+  background-color:rgb(129, 28, 160);
+  position:relative;
+  left: 4px;
+  z-index: -5px;
+ 
+}
+.a1{
+  animation: aa1 1s linear infinite;
+}
+@keyframes aa1{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+
+}
+ .a2{
+  animation: aa2 1s linear infinite;
+  animation-delay: 0.08s;
+}
+@keyframes aa2{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+.a3{
+  animation: aa3 1s linear infinite;
+  animation-delay: 0.16s;
+}
+@keyframes aa3{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+.a4{
+  animation: aa4 1s linear infinite;
+  animation-delay: 0.24s;
+}
+@keyframes aa4{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+
+.a5{
+  animation: aa5 1s linear infinite;
+  animation-delay: 0.40s;
+}
+@keyframes aa5{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+.a6{
+  animation: aa6 1s linear infinite;
+  animation-delay: 0.48s;
+}
+@keyframes aa6{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+.a7{
+  animation: aa7 1s linear infinite;
+  animation-delay: 0.56s;
+}
+@keyframes aa7{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+.a8{
+  animation: aa8 1s linear infinite;
+  animation-delay: 0.64s;
+}
+@keyframes aa8{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+.a9{
+  animation: aa9 1s linear infinite;
+  animation-delay: 0.72s;
+}
+@keyframes aa9{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+.a10{
+  animation: aa10 1s linear infinite;
+  animation-delay: 0.80s;
+}
+@keyframes aa10{
+  0%{
+      transform: translateY(0px);
+  }
+  25%{
+       transform: translateY(-20px);
+  }
+  50%{
+      transform:translateY(0px) ;
+  }
+ 75%{
+       transform: translateY(20px); 
+       opacity: 0;
+ }
+ 100%{
+       transform: translateY(0px);
+       opacity: 1;
+ }
+}
+

@@ -1,0 +1,132 @@
+
+
+html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color:white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(2,0,36);
+  background: linear-gradient(360deg, rgba(2,0,36,1) 0%, rgba(9,83,121,1) 46%, rgba(0,212,255,1) 100%);
+  overflow: hidden;
+}
+ body{
+  height: 100vh;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:transparent
+ }
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+  padding: 20px;
+  text-align: center;
+  color: rgb(236, 225, 163);
+ background-color: transparent;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: rgb(255, 255, 255);
+  animation: slideDown 1s ease forwards;
+  opacity: 0; /* Start hidden */
+}
+
+.home-container p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  color: rgb(255, 255, 255);
+  animation: fadeIn 1s ease 0.2s forwards;
+  opacity: 0; /* Start hidden */
+}
+
+.start-quiz-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  animation: zoomIn 1s ease 0.4s forwards;
+  opacity: 0; /* Start hidden */
+}
+
+.start-quiz-button:hover {
+  background-color: #45a049;
+}
+
+.features {
+  margin-top: 20px;
+  animation: fadeInUp 1s ease 0.6s forwards;
+  opacity: 0; /* Start hidden */
+}
+
+/* Keyframe animations */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.features ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.features li {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}

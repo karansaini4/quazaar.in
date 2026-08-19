@@ -1,0 +1,108 @@
+html, body {
+    height: 110%;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+  }
+  
+  .signup-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: transparent;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    padding: 20px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    height:75vh;
+    
+  }
+  
+  .signup-container:hover {
+    transform: translateY(-5px);
+  }
+  
+  .signup-container h2 {
+    margin-bottom: 0px;
+    font-size: 2rem;
+    color: #ffffff;
+    margin-top: 0px;
+  }
+  
+  .signup-container input[type="text"],
+  .signup-container input[type="email"],
+  .signup-container input[type="password"] {
+    width: 90%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #1d9bc1;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    
+  }
+  .signup-container input {
+    background-color:rgb(18, 212, 234);
+  }
+  
+  .signup-container input[type="text"]:focus,
+  .signup-container input[type="email"]:focus,
+  .signup-container input[type="password"]:focus {
+    border-color: #6a11cb;
+    outline: none;
+  }
+  
+  .signup-container button {
+    width: 100%;
+    padding: 15px;
+    background-color: #6a11cb;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .signup-container button:hover {
+    background-color: #2575fc;
+  }
+  
+  .signup-container p {
+    margin-top: 10px;
+    color: #ffffff;
+    margin-bottom: 0%;
+  }
+  
+  .signup-container a {
+    color: #6a11cb;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  .error-message {
+    color: red;
+    font-size: 14px;
+    text-align: center;
+}
+
+.success-message {
+    color: green;
+    font-size: 14px;
+    text-align: center;
+}
+  .signup-container a:hover {
+    color: #2575fc;
+  }
+  
+  @media (max-width: 400px) {
+    .signup-container {
+      width: 90%;
+    }
+  }
+  
